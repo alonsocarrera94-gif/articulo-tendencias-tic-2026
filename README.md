@@ -475,7 +475,7 @@ Organisation for Economic Co-operation and Development. (2026b). *Policies suppo
 
 ### Declaración de transparencia académica
 
-Se utilizó inteligencia artificial generativa como herramienta de apoyo para la estructuración, redacción y organización del contenido. La revisión crítica, la validación de las referencias y la responsabilidad académica del documento corresponden a los autores.
+El documento contó con asistencia de inteligencia artificial generativa en su estructuración y redacción. Corresponde a los autores revisar críticamente el contenido, comprobar las fuentes y asumir la responsabilidad académica.
 
 ---
 
